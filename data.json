@@ -1,0 +1,98 @@
+[
+    {
+        "cardTitle":"Deep earth",
+        "cardDesktopImage": "images/desktop/image-deep-earth.jpg",
+        "cardMobileImage": "images/mobile/image-deep-earth.jpg",
+        "cardImageAltText":"image of the earth from outer space",
+        "cardLink" : "#",
+        "isCardHidden" : false
+    },
+    {
+        "cardTitle":"Night Arcade",
+        "cardDesktopImage": "images/desktop/image-night-arcade.jpg",
+        "cardMobileImage": "images/mobile/image-night-arcade.jpg",
+        "cardImageAltText":"image of an arcade game machine",
+        "cardLink" : "#",
+        "isCardHidden" : false
+    },
+    {
+        "cardTitle":"Soccer team VR",
+        "cardDesktopImage": "images/desktop/image-soccer-team.jpg",
+        "cardMobileImage": "images/mobile/image-soccer-team.jpg",
+        "cardImageAltText":"image of a soccer player in a red shirt",
+        "cardLink" : "#",
+        "isCardHidden" : false
+    },
+    {
+        "cardTitle":"The Grid",
+        "cardDesktopImage": "images/desktop/image-grid.jpg",
+        "cardMobileImage": "images/mobile/image-grid.jpg",
+        "cardImageAltText":"image of a race car",
+        "cardLink" : "#",
+        "isCardHidden" : false
+    },
+    {
+        "cardTitle":"From up above VR",
+        "cardDesktopImage": "images/desktop/image-from-above.jpg",
+        "cardMobileImage": "images/mobile/image-from-above.jpg",
+        "cardImageAltText":"image of the areial view of roads that pass through a forest",
+        "cardLink" : "#",
+        "isCardHidden" : false
+    },
+    {
+        "cardTitle":"Pocket borealis",
+        "cardDesktopImage": "images/desktop/image-pocket-borealis.jpg",
+        "cardMobileImage": "images/mobile/image-pocket-borealis.jpg",
+        "cardImageAltText":"image of the nothern lights",
+        "cardLink" : "#",
+        "isCardHidden" : false
+    },
+    {
+        "cardTitle":"The curiosity",
+        "cardDesktopImage": "images/desktop/image-curiosity.jpg",
+        "cardMobileImage": "images/mobile/image-curiosity.jpg",
+        "cardImageAltText":"image of the curiosity rover on mars",
+        "cardLink" : "#",
+        "isCardHidden" : false
+    },
+    {
+        "cardTitle":"Make it fisheye",
+        "cardDesktopImage": "images/desktop/image-fisheye.jpg",
+        "cardMobileImage": "images/mobile/image-fisheye.jpg",
+        "cardImageAltText":"image of a street seen through a circular lens effect",
+        "cardLink" : "#",
+        "isCardHidden" : false
+    },
+    {
+        "cardTitle":"Card #1",
+        "cardDesktopImage": "images/desktop/image-fisheye.jpg",
+        "cardMobileImage": "images/mobile/image-fisheye.jpg",
+        "cardImageAltText":"image of a street seen through a circular lens effect",
+        "cardLink" : "#",
+        "isCardHidden" : true
+    },
+    {
+        "cardTitle":"Card #2",
+        "cardDesktopImage": "images/desktop/image-fisheye.jpg",
+        "cardMobileImage": "images/mobile/image-fisheye.jpg",
+        "cardImageAltText":"image of a street seen through a circular lens effect",
+        "cardLink" : "#",
+        "isCardHidden" : true
+    },
+    {
+        "cardTitle":"Card #3",
+        "cardDesktopImage": "images/desktop/image-fisheye.jpg",
+        "cardMobileImage": "images/mobile/image-fisheye.jpg",
+        "cardImageAltText":"image of a street seen through a circular lens effect",
+        "cardLink" : "#",
+        "isCardHidden" : true
+    },
+    {
+        "cardTitle":"Crad #4",
+        "cardDesktopImage": "images/desktop/image-fisheye.jpg",
+        "cardMobileImage": "images/mobile/image-fisheye.jpg",
+        "cardImageAltText":"image of a street seen through a circular lens effect",
+        "cardLink" : "#",
+        "isCardHidden" : true
+    }
+]

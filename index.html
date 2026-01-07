@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+  <title>Frontend Mentor | Loopstudios landing page</title>
+</head>
+<body>
+
+  <!-- <div class="hero-wrapper"> -->
+
+  <header>
+    <nav class="header-nav-container wrapper">
+
+      <div class="logo-nav-btn-container">
+        <a href="#" class="header-nav-img-link">
+          <img src="images/logo.svg" class="header-nav-img">
+        </a>
+        <button class="primary-navigation-toggle-btn" aria-expanded="false"></button>
+      </div>
+        
+      <ul class="header-navigation " data-visible="false">
+        <li><a href="#" class="nav-links-text text-clr-neutral-100 fw-bold underline-on-hover" >About</a></li>
+        <li><a href="#" class="nav-links-text text-clr-neutral-100 fw-bold underline-on-hover">Careers</a></li>
+        <li><a href="#" class="nav-links-text text-clr-neutral-100 fw-bold underline-on-hover">Events</a></li>
+        <li><a href="#" class="nav-links-text text-clr-neutral-100 fw-bold underline-on-hover">Products</a></li>
+        <li><a href="#" class="nav-links-text text-clr-neutral-100 fw-bold underline-on-hover">Support</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  
+  <main>
+
+    <section class="hero"> 
+      <div class="hero-text wrapper">
+        <h1 class="hero-title title">Immersive experiences that deliver</h1>
+      </div>
+    </section>
+
+
+    <section class="home-intro wrapper">
+      <picture class="home-intro-img">
+        <source media="(min-width: 720px)" srcset="images/desktop/image-interactive.jpg" alt="image of a man wearing a VR headset">
+        <img src="images/mobile/image-interactive.jpg" alt="image of a man wearing a VR headset">
+      </picture>
+      <div class="home-intro-text-container">
+        <h2 class="home-intro-title title">The leader in interactive VR</h2>
+        <p class="home-intro-text">
+          Founded in 2011, Loopstudios has been producing world-class virtual reality 
+          projects for some of the best companies around the globe. Our award-winning 
+          creations have transformed businesses through digital experiences that bind 
+          to their brand.
+        </p>
+      </div>
+    </section>
+
+    <section class="creations-container wrapper">
+      <h2 class="creations-title title">Our Creations</h2>
+      <button class="creations-see-all-btn">See All</button>
+      <div class="creation-cards-container">
+        <!-- CARDS ARE ADDED DYNAMICALLY FROM A JSON FILE TO MIMINC AN API CALL :) -->
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-container wrapper">
+
+      <nav class="footer-nav-container">
+        <a href="#" class="footer-logo">
+          <img src="images/logo.svg" >
+        </a>
+        <ul class="footer-navigation">
+          <li><a href="#" class="nav-links-text underline-on-hover">About</a></li>
+          <li><a href="#" class="nav-links-text underline-on-hover">Careers</a></li>
+          <li><a href="#" class="nav-links-text underline-on-hover">Events</a></li>
+          <li><a href="#" class="nav-links-text underline-on-hover">Products</a></li>
+          <li><a href="#" class="nav-links-text underline-on-hover">Support</a></li>
+        </ul>
+      </nav>
+
+      <section class="footer-socials-container">
+        <div class="socials-group">
+          <a href="#" class="social-icon underline-on-hover">
+            <img src="images/icon-facebook.svg" alt="Facebook icon">
+          </a>
+          <a href="#" class="social-icon underline-on-hover">
+            <img src="images/icon-twitter.svg" alt="Twitter icon">
+          </a>
+          <a href="#" class="social-icon underline-on-hover">
+            <img src="images/icon-pinterest.svg" alt="Pinterest icon">
+          </a>
+          <a href="#" class="social-icon underline-on-hover">
+            <img src="images/icon-instagram.svg" alt="Instagram icon">
+          </a>
+        </div>
+        <p class="text-clr-neutral-300">© 2021 Loopstudios. All rights reserved.</p>
+      </section>
+
+    </div>
+
+    <div class="attribution text-clr-neutral-300 wrapper">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" class="text-clr-neutral-100 underline-on-hover">Frontend Mentor</a>. 
+      Coded by <a href="#" class="text-clr-neutral-100 underline-on-hover">Lwebuga Aloyzious</a>.
+    </div>
+
+  </footer>
+
+
+  
+</body>
+</html>
